@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syeda Fajr Gillani | Creative Designer & UI Specialist</title>
+    <meta name="description" content="Portfolio of Syeda Fajr Gillani, a creative designer specializing in UI/UX, branding, and digital experiences.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css?v=1.3">
+    
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.0.45/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</head>
+<body>
+    <!-- Project Gallery Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content" data-lenis-prevent>
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Project Gallery</h2>
+            <div id="modal-gallery" class="modal-gallery">
+                <!-- Images will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <span class="loader-text">FAJR GILLANI</span>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <a href="#" class="logo">F<span>.</span>G</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Work</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-sphere sphere-1"></div>
+            <div class="gradient-sphere sphere-2"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-intro reveal">Hello, I'm</p>
+                <h1 class="hero-name reveal">Syeda Fajr Gillani</h1>
+                <h2 class="hero-title reveal">Accounting & Finance <span>|</span> Financial Analyst</h2>
+                <p class="hero-tagline reveal">Undergraduate at COMSATS University Islamabad. Skilled in financial statement analysis, budgeting, and Excel, paired with creative expertise in graphic design and visual reporting.</p>
+                <div class="hero-btns reveal">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#about" class="btn btn-secondary">About Me</a>
+                    <a href="Syeda Fajr Gillani CV.pdf" class="btn btn-secondary btn-cv" download>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download CV
+                    </a>
+                    <a href="#skills" class="btn btn-secondary">Skills</a>
+                    <a href="#experience" class="btn btn-secondary">Experience</a>
+                    <a href="#achievements" class="btn btn-secondary">Achievements</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-grid">
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="about-desc">
+                        I am a detail-oriented <strong>Accounting & Finance undergraduate</strong> at COMSATS University Islamabad, with a strong academic foundation in financial accounting, business finance, budgeting, and financial reporting.
+                    </p>
+                    <p class="about-desc">
+                        What sets me apart is my additional expertise in <strong>graphic design and visual communication</strong>. I specialize in bridging the gap between rigorous financial data and clear visual design—transforming complex datasets into professional, intuitive reports, presentations, and dashboards.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="pic.jpeg" alt="Fajr Gillani Professional Photo">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title centered">Featured Work</h2>
+            
+            <div class="projects-sub-section finance-section">
+                <h3 class="work-category-title">Financial Analysis & Projects</h3>
+                <div class="projects-grid">
+                    <!-- Project 1: Financial Analysis & Reporting -->
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="empty-ui-state" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 2rem; background: var(--gray-dark); border: none;">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent-lavender)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;">
+                                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                                </svg>
+                                <span class="project-tools">Excel • Ratio Analysis • Financial Reporting</span>
+                                <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin: 1rem 0 0.5rem; color: var(--text-color);">Financial Analysis & Reporting</h3>
+                                <p style="color: var(--gray-light); font-size: 0.9rem; line-height: 1.5; margin: 0;">Conducted ratio analysis and interpreted financial data for academic coursework, producing detailed financial reports.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2: Budgeting & Financial Planning -->
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="empty-ui-state" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 2rem; background: var(--gray-dark); border: none;">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent-rose)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;">
+                                    <rect x="3" y="4" width="18" height="16" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                <span class="project-tools">Excel • Budgeting Models • Scenario Evaluation</span>
+                                <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin: 1rem 0 0.5rem; color: var(--text-color);">Budgeting & Financial Planning</h3>
+                                <p style="color: var(--gray-light); font-size: 0.9rem; line-height: 1.5; margin: 0;">Developed budgeting models and applied financial planning concepts to evaluate complex business scenarios.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-sub-section">
+                <h3 class="work-category-title">Posts & Reels</h3>
+                <div class="swiper projects-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Project 1: Ampflick Branding -->
+                        <div class="swiper-slide">
+                            <div class="project-card">
+                                <div class="project-img">
+                                    <img src="projects/projects/ampflick post.png" alt="Ampflick Brand Identity">
+                                    <div class="project-overlay">
+                                        <div class="project-info">
+                                            <span class="project-tools">Photoshop • Illustrator</span>
+                                            <h3>Ampflick Branding</h3>
+                                            <p>Visual identity and social media creatives for a creative agency.</p>
+                                            <a href="projects/projects/ampflick post.png" target="_blank" class="project-link">View Design</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Project 5: Coffee Reel -->
+                        <div class="swiper-slide">
+                            <div class="project-card">
+                                <div class="project-img">
+                                    <img src="projects/ForCoffe.png" alt="Coffee Branding Reel">
+                                    <div class="project-overlay">
+                                        <div class="project-info">
+                                            <span class="project-tools">Motion Graphics • Reel</span>
+                                            <h3>Coffee Branding Reel</h3>
+                                            <p>Dynamic motion graphics for a premium coffee experience.</p>
+                                            <a href="projects/projects/coffee.mp4" target="_blank" class="project-link">Watch Reel</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Project 6: Society Proposal -->
+                        <div class="swiper-slide">
+                            <div class="project-card">
+                                <div class="project-img">
+                                    <img src="projects/ForProposal.png" alt="Ampflick Society Proposal">
+                                    <div class="project-overlay">
+                                        <div class="project-info">
+                                            <span class="project-tools">Proposal • PDF</span>
+                                            <h3>Ampflick Society Proposal</h3>
+                                            <p>Comprehensive brand proposal and strategic design document.</p>
+                                            <a href="projects/projects/Ampflick society Proposal.pdf" target="_blank" class="project-link">Read Proposal</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Project 7: Fruits Reel -->
+                        <div class="swiper-slide">
+                            <div class="project-card">
+                                <div class="project-img">
+                                    <img src="projects/ForFruits.png" alt="Fresh Fruits Motion">
+                                    <div class="project-overlay">
+                                        <div class="project-info">
+                                            <span class="project-tools">Motion Design • Reel</span>
+                                            <h3>Fresh Fruits Motion</h3>
+                                            <p>Vibrant motion studies and product visualization.</p>
+                                            <a href="projects/projects/fruits.mp4" target="_blank" class="project-link">Watch Reel</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pagination/Navigation -->
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+                <div class="see-more-mini">
+                    <a href="work.html?filter=posts" class="btn-text">Choose your favourite one→</a>
+                </div>
+            </div>
+
+            <div class="projects-sub-section ui-section">
+                <h3 class="work-category-title">UI Designs</h3>
+                <div class="projects-grid">
+                    <!-- UI Project 1: Atmospheric Lens (Weather App) -->
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="UI/WeatherApp/Home Dashboard.png" alt="Atmospheric Lens Weather UI">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <span class="project-tools">Figma • UI/UX</span>
+                                    <h3>Atmospheric Lens</h3>
+                                    <p>Professional weather dashboard with a focus on data visualization and clarity.</p>
+                                    <button class="project-link ui-view-btn" data-project="weather">View All Screens</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- UI Project 2: ScentSphere -->
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="UI/ScentSphere/Scent Sphere Homepage.png" alt="ScentSphere E-commerce UI">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <span class="project-tools">Figma • E-commerce</span>
+                                    <h3>ScentSphere</h3>
+                                    <p>A premium fragrance e-commerce experience with an editorial aesthetic.</p>
+                                    <button class="project-link ui-view-btn" data-project="scentsphere">View All Screens</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div> <!-- Closing projects-grid -->
+                <div class="see-more-mini">
+                    <a href="work.html?filter=ui" class="btn-text">Have a galance at all my Designs →</a>
+                </div>
+            </div> <!-- Closing projects-sub-section -->
+
+
+
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title centered">Skills & Expertise</h2>
+            
+            <div class="skills-grid">
+                <div class="skills-category">
+                    <h3>Accounting & Finance</h3>
+                    <div class="skills-badges">
+                        <div class="skill-badge">Financial Accounting</div>
+                        <div class="skill-badge">Financial Analysis</div>
+                        <div class="skill-badge">Bookkeeping</div>
+                        <div class="skill-badge">Cost Accounting</div>
+                        <div class="skill-badge">Budgeting & Financial Planning</div>
+                        <div class="skill-badge">Business Finance</div>
+                        <div class="skill-badge">Financial Reporting</div>
+                        <div class="skill-badge">Ratio Analysis</div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3>Software & Tools</h3>
+                    <div class="skills-badges">
+                        <div class="skill-badge">Microsoft Excel</div>
+                        <div class="skill-badge">Google Sheets</div>
+                        <div class="skill-badge">Canva</div>
+                        <div class="skill-badge">Figma</div>
+                        <div class="skill-badge">Microsoft Word</div>
+                        <div class="skill-badge">PowerPoint</div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3>Design & Visual Communication</h3>
+                    <div class="skills-badges">
+                        <div class="skill-badge">Canva Designing</div>
+                        <div class="skill-badge">Presentation Design</div>
+                        <div class="skill-badge">Social Media Graphics</div>
+                        <div class="skill-badge">Infographics & Visual Reports</div>
+                        <div class="skill-badge">Branding & Content Creation</div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3>Professional Strengths</h3>
+                    <div class="skills-badges">
+                        <div class="skill-badge">Analytical Thinking</div>
+                        <div class="skill-badge">Problem Solving</div>
+                        <div class="skill-badge">Attention to Detail</div>
+                        <div class="skill-badge">Data Organization</div>
+                        <div class="skill-badge">Team Collaboration</div>
+                        <div class="skill-badge">Communication Skills</div>
+                        <div class="skill-badge">Time Management</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <h2 class="section-title centered">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">March 2026 – April 2026</span>
+                        <h3>Social Media Management Intern @ Canva Fluxx</h3>
+                        <p>Assisted in content planning and campaign execution across social media platforms. Managed content scheduling, audience engagement activities, and supported digital marketing initiatives and online branding strategies.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">October 1, 2025</span>
+                        <h3>Soft Skills Training Program Participant @ ICMPD & OEC</h3>
+                        <p>Completed a 10-hour training program focused on employability skills, professional communication, and workplace development.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">September 2025</span>
+                        <h3>Canva Design Program Participant @ Fluxxion</h3>
+                        <p>Completed a 4-week program in collaboration with Google Developers Group, gaining experience in creative content creation and branding.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">August 2025 – October 2025</span>
+                        <h3>Graphic Design Intern @ Ampflick</h3>
+                        <p>Designed marketing materials, banners, and social media content for digital campaigns. Collaborated with team members to maintain brand consistency, improve audience engagement, and delivered creative projects within deadlines while ensuring quality standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section">
+        <div class="container">
+            <h2 class="section-title centered">Key Achievements</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <span class="achievement-year">2026</span>
+                    <h3>Social Media Internship Certificate</h3>
+                    <p>Earned official internship completion certificate from Canva Fluxx for digital marketing and branding campaigns.</p>
+                </div>
+                <div class="achievement-card">
+                    <span class="achievement-year">2025</span>
+                    <h3>Canva Design Certification</h3>
+                    <p>Completed intensive canvas design programs under Fluxxion in collaboration with Google Developers Group.</p>
+                </div>
+                <div class="achievement-card">
+                    <span class="achievement-year">2025</span>
+                    <h3>Graphic Design Certificate (Ampflick)</h3>
+                    <p>Awarded official certificate for graphic design excellence and digital campaign contributions at Ampflick.</p>
+                </div>
+                <div class="achievement-card">
+                    <span class="achievement-year">2025</span>
+                    <h3>Top Fellow Recognition</h3>
+                    <p>Honored as a Top Fellow for Designing Batch 6 by Professor Uzair (Canvafluxx & Fluxxion).</p>
+                </div>
+            </div>
+
+            <div class="certifications-section">
+                <h3 class="section-subtitle centered">Professional Certifications</h3>
+                <div class="certificates-grid">
+                    <div class="certificate-card">
+                        <div class="certificate-img">
+                            <img src="Achievements/Certificate 1.jpeg" alt="Certificate 1">
+                        </div>
+                        <div class="certificate-info">
+                            <span class="achievement-year">2025</span>
+                            <h4>Design Certification I</h4>
+                            <a href="Achievements/Certificate 1.jpeg" target="_blank" class="certificate-link">View Full Size</a>
+                        </div>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-img">
+                            <img src="Achievements/Certificate 2.jpeg" alt="Certificate 2">
+                        </div>
+                        <div class="certificate-info">
+                            <span class="achievement-year">2025</span>
+                            <h4>Design Certification II</h4>
+                            <a href="Achievements/Certificate 2.jpeg" target="_blank" class="certificate-link">View Full Size</a>
+                        </div>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-img">
+                            <img src="Achievements/certificate 3.png" alt="Industry Recognition III">
+                        </div>
+                        <div class="certificate-info">
+                            <span class="achievement-year">2025</span>
+                            <h4>Industry Recognition III</h4>
+                            <a href="Achievements/certificate 3.png" target="_blank" class="certificate-link">View Full Size</a>
+                        </div>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-img">
+                            <img src="Achievements/certificate 4.png" alt="Specialized Workshop IV">
+                        </div>
+                        <div class="certificate-info">
+                            <span class="achievement-year">2025</span>
+                            <h4>Specialized Workshop IV</h4>
+                            <a href="Achievements/certificate 4.png" target="_blank" class="certificate-link">View Full Size</a>
+                        </div>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-img">
+                            <img src="Achievements/certificate 5.png" alt="Technical Achievement V">
+                        </div>
+                        <div class="certificate-info">
+                            <span class="achievement-year">2026</span>
+                            <h4>Technical Achievement V</h4>
+                            <a href="Achievements/certificate 5.png" target="_blank" class="certificate-link">View Full Size</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title centered">Contact Me</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's Create Together</h3>
+                    <p>Have an exciting project in mind? Or just want to say hi? I'm currently open to new opportunities and collaborations.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/fajr-gillani-022766354?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link">LinkedIn</a>
+                        <a href="https://wa.me/qr/RAZLKTCOCV5LA1" class="social-link">Whatsapp</a>
+                        <a href="https://www.instagram.com/pixe.muse?igsh=MWxlM2drZG9wbGQ0eg==" class="social-link">Instagram</a>
+                        <a href="https://www.fiverr.com/s/qDWRqKy" class="social-link">Fiverr</a>
+                    </div>
+                    <div class="contact-email">
+                        <a href="mailto:fajrgillani08@gmail.com">fajrgillani08@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form" action="https://formspree.io/f/xvzyjper" method="POST" enctype="multipart/form-data">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <div class="form-group attachment-section">
+                            <label class="attachment-label">ATTACH IMAGE (OPTIONAL - MAX 5MB)</label>
+                            <div class="attachment-upload">
+                                <input type="file" id="image-upload" name="attachment" accept="image/*" hidden>
+                                <div class="upload-box" id="upload-trigger">
+                                    <span class="plus-icon">+</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Fajr Gillani. All Rights Reserved.</p>
+                <p class="signature">With Grace & Design.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
